@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Harsh Raj — AI / Software Engineer</title>
+  <meta name="description" content="meet Harsh. an AI / software engineer who designs it, builds it and ships it." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&family=Permanent+Marker&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- ===== Top marquee ===== -->
+  <div class="marquee" id="marquee">
+    <div class="marquee__track">
+      <span>OPEN TO SDE &amp; AI ENGINEER ROLES — LET'S BUILD SOMETHING LOUD</span><i>◆</i>
+      <span>OPEN TO SDE &amp; AI ENGINEER ROLES — LET'S BUILD SOMETHING LOUD</span><i>◆</i>
+      <span>OPEN TO SDE &amp; AI ENGINEER ROLES — LET'S BUILD SOMETHING LOUD</span><i>◆</i>
+      <span>OPEN TO SDE &amp; AI ENGINEER ROLES — LET'S BUILD SOMETHING LOUD</span><i>◆</i>
+      <span>OPEN TO SDE &amp; AI ENGINEER ROLES — LET'S BUILD SOMETHING LOUD</span><i>◆</i>
+      <span>OPEN TO SDE &amp; AI ENGINEER ROLES — LET'S BUILD SOMETHING LOUD</span><i>◆</i>
+    </div>
+    <button class="marquee__close" id="marqueeClose" aria-label="Close banner">✕</button>
+  </div>
+
+  <!-- ===== Header ===== -->
+  <header class="header" id="header">
+    <a href="#top" class="logo">Harsh<span class="logo__bolt">⚡</span></a>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- ===== Menu overlay ===== -->
+  <nav class="menu" id="menu" aria-hidden="true">
+    <ul class="menu__list">
+      <li><a href="#about"><em>01</em><span data-text="ABOUT">ABOUT</span></a></li>
+      <li><a href="#experience"><em>02</em><span data-text="EXPERIENCE">EXPERIENCE</span></a></li>
+      <li><a href="#work"><em>03</em><span data-text="WORK">WORK</span></a></li>
+      <li><a href="#faq"><em>04</em><span data-text="BEFORE YOU ASK">BEFORE YOU ASK</span></a></li>
+      <li><a href="#contact"><em>05</em><span data-text="SAY HI">SAY HI</span></a></li>
+    </ul>
+    <div class="menu__foot">
+      <a href="mailto:rajharsh71018@gmail.com">rajharsh71018@gmail.com</a>
+      <span>PUNE, INDIA</span>
+    </div>
+  </nav>
+
+  <main id="top">
+    <!-- ===== Hero ===== -->
+    <section class="hero">
+      <p class="hero__hello mono">HELLO, <span class="hero__name">{{ stranger }}</span></p>
+
+      <div class="hero__stage">
+        <h1 class="hero__big hero__big--l" aria-hidden="true">MEET</h1>
+        <figure class="hero__photo">
+          <img src="assets/harsh-portrait.webp" alt="Harsh Raj in a navy shirt, standing in an office" />
+          <svg class="scribble" viewBox="0 0 400 520" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M18 60 C 2 140, 30 210, 12 290 S 28 420, 16 500" />
+            <path d="M44 120 C 34 190, 58 250, 40 330 S 56 430, 46 480" />
+            <path d="M372 40 C 392 120, 362 200, 384 270 S 360 390, 380 470" />
+            <path d="M346 150 C 334 220, 360 290, 342 360 S 356 440, 340 505" />
+            <path d="M300 18 C 322 30, 340 22, 358 34" />
+            <path d="M60 470 c 6 -10 12 6 18 -4 s 12 6 18 -4 s 12 6 18 -4" />
+          </svg>
+        </figure>
+        <h1 class="hero__big hero__big--r">HARSH</h1>
+      </div>
+
+      <p class="hero__tag mono">AN AI / SOFTWARE ENGINEER WHO DESIGNS IT, BUILDS IT &amp; SHIPS IT.</p>
+      <a href="#about" class="scroll-cue mono" aria-label="Scroll down">SCROLL ↓</a>
+    </section>
+
+    <!-- ===== Handwritten quote ===== -->
+    <section class="quote" id="about">
+      <blockquote class="quote__text marker">
+        <span class="line">“ship it. break it.</span>
+        <span class="line">fix it. ship it again.</span>
+        <span class="line">that's not a process —</span>
+        <span class="line">that's a lifestyle.”</span>
+        <cite class="line">— me, at 2am, mid-deploy</cite>
+      </blockquote>
+      <figure class="polaroid">
+        <img src="assets/harsh-night.jpg" alt="Harsh sitting on a sea-facing wall at night with the city skyline behind" loading="lazy" />
+        <figcaption class="marker">off-duty mode</figcaption>
+      </figure>
+      <svg class="squiggles" viewBox="0 0 800 60" aria-hidden="true">
+        <path d="M40 30 l6 -8 l6 16 l6 -16 l6 8" />
+        <path d="M380 34 l5 -6 l5 12 l5 -12 l5 6" />
+        <path d="M720 26 l6 -8 l6 16 l6 -16 l6 8 l6 -8" />
+      </svg>
+    </section>
+
+    <!-- ===== Person + skills ===== -->
+    <section class="person">
+      <div class="person__copy">
+        <h2 class="display accent">I'M YOUR GUY<br />TO SHIP SH*T</h2>
+        <p>
+          i've built two startups' products solo — from figma to FastAPI to prod.
+          i've turned keyword search into semantic search that actually gets what people mean.
+          i've shipped AI agents that answer from real data, not vibes.
+          name it, i've done it. if not, eh, i'll just figure it out.
+        </p>
+        <p>whenever, wherever, i don't do mediocre.</p>
+        <a href="#contact" class="bracket mono"><span>PUT ME TO WORK</span></a>
+      </div>
+      <div class="person__skills" id="skills">
+        <ul>
+          <li>PYTHON</li>
+          <li>TYPESCRIPT</li>
+          <li>FASTAPI</li>
+          <li>NEXT.JS</li>
+          <li>REACT</li>
+          <li>LANGGRAPH</li>
+          <li>RAG</li>
+          <li>FAISS</li>
+          <li>POSTGRESQL</li>
+          <li>DOCKER</li>
+          <li>AWS</li>
+          <li>SYSTEM DESIGN</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== Experience ===== -->
+    <section class="exp" id="experience">
+      <h2 class="display accent reveal">WHERE I PUT<br />IN THE HOURS.</h2>
+      <ol class="exp__list">
+        <li class="exp__item reveal">
+          <div class="exp__meta mono"><span>MAY 2025 — PRESENT</span><span>PUNE</span></div>
+          <div class="exp__body">
+            <h3>AI ENGINEER <em>@ CROCCLE</em></h3>
+            <p class="exp__stack mono">NLP · HUGGING FACE · SENTENCE EMBEDDINGS · FAISS</p>
+            <ul>
+              <li>Work on the NLP pipeline behind voice &amp; typed search — intent recognition is <b>~20% more accurate</b> than the old keyword matching.</li>
+              <li>Designed and tested intent-classification models with Hugging Face Transformers, cutting irrelevant results on the busiest query types.</li>
+              <li>Moved search from keyword lookups to <b>semantic search</b> with sentence embeddings + FAISS.</li>
+              <li>Added structured data &amp; schema markup so AI search engines index our content faster.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="exp__item reveal">
+          <div class="exp__meta mono"><span>JUL 2026 — PRESENT</span><span>FREELANCE</span></div>
+          <div class="exp__body">
+            <h3>FULL-STACK DEVELOPER <em>@ BOOKLYNK EV</em></h3>
+            <p class="exp__stack mono">NEXT.JS · REACT · TYPESCRIPT · FASTAPI · POSTGRESQL · SQLALCHEMY · ALEMBIC · DOCKER · RAILWAY · VERCEL</p>
+            <ul>
+              <li><b>Only developer on the product</b> — designed the UI, wrote frontend &amp; backend, Dockerised and deployed it. Live, with real customers.</li>
+              <li>Separate portals for investors, riders, businesses &amp; admins on one FastAPI + PostgreSQL backend — bookings, trips, fleets, earnings, payments, KYC.</li>
+              <li>JWT login + role-based access so every user sees only their own investments, vehicles and earnings.</li>
+              <li>Rider app in React.js with maps, QR scanning and push notifications.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="exp__item reveal">
+          <div class="exp__meta mono"><span>MAY 2026</span><span>FREELANCE</span></div>
+          <div class="exp__body">
+            <h3>FULL-STACK DEV &amp; UI DESIGNER <em>@ FRICTION CHARGE</em></h3>
+            <p class="exp__stack mono">NEXT.JS · REACT · TYPESCRIPT · FASTAPI · POSTGRESQL · VERCEL</p>
+            <ul>
+              <li>Designed and built the company website solo — first mockups to going live. Friction Charge runs DC fast-charging stations across India.</li>
+              <li>Walks franchise partners through charger plans, the network &amp; the tech, with a plan comparison and a network map.</li>
+              <li>Enquiry form for partner leads, plus SEO tags and image optimisation for fast loads.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="exp__item reveal">
+          <div class="exp__meta mono"><span>AUG 2022 — MAY 2026</span><span>CGPA 8.5</span></div>
+          <div class="exp__body">
+            <h3>B.TECH, CSE <em>@ IIIT PUNE</em></h3>
+            <p class="exp__stack mono">DSA · OOP · DBMS · OS · COMPUTER NETWORKS · SYSTEM DESIGN</p>
+            <ul>
+              <li>Ranked in the <b>top 1.5% of JEE 2022</b> among 1M+ candidates nationwide.</li>
+            </ul>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ===== Work ===== -->
+    <section class="work" id="work">
+      <h2 class="work__title display accent">WORK I'M SUPER<br />PROUD OF.</h2>
+
+      <div class="work__cards">
+        <a class="card card--a" href="https://booklynkev.com" target="_blank" rel="noopener" style="--r:-6deg; --x:2%;" data-speed="0.10">
+          <p class="card__note mono">one-man army:<br />4 portals, 1 backend,<br />real customers.</p>
+          <div class="card__art"><span class="card__num">01</span><span class="card__name">BOOKLYNK<br />EV</span></div>
+          <p class="card__tags mono">next.js · fastapi · postgres · docker</p>
+        </a>
+
+        <a class="card card--b" href="#experience" style="--r:4deg; --x:24%;" data-speed="-0.06">
+          <p class="card__note mono">keyword search → <s>guesswork</s><br />semantic search.</p>
+          <div class="card__art"><span class="card__num">02</span><span class="card__name">CROCCLE<br />SEARCH</span></div>
+          <p class="card__tags mono">nlp · transformers · faiss · +20% intent acc.</p>
+        </a>
+
+        <a class="card card--a" href="https://aivora-sooty-sigma.vercel.app" target="_blank" rel="noopener" style="--r:5deg; --x:58%;" data-speed="0.14">
+          <p class="card__note mono">SEO, but for AI answers.<br />do ChatGPT, Gemini, Claude<br />&amp; Perplexity know you?</p>
+          <div class="card__art"><span class="card__num">03</span><span class="card__name">AIVORA</span></div>
+          <p class="card__tags mono">next.js · typescript · claude api · vercel</p>
+        </a>
+
+        <a class="card card--b" href="https://frictioncharge.com" target="_blank" rel="noopener" style="--r:-3deg; --x:8%;" data-speed="-0.04">
+          <p class="card__note mono">mockup → live site,<br />solo. DC fast-charging,<br />across India.</p>
+          <div class="card__art"><span class="card__num">04</span><span class="card__name">FRICTION<br />CHARGE</span></div>
+          <p class="card__tags mono">next.js · react · seo · ui design</p>
+        </a>
+
+        <a class="card card--a" href="https://github.com/Harshraj7718" target="_blank" rel="noopener" style="--r:-5deg; --x:46%;" data-speed="0.08">
+          <p class="card__note mono">an agent that reads<br />before it talks.<br />(+ pytest evals)</p>
+          <div class="card__art"><span class="card__num">05</span><span class="card__name">AUTOSTREAM<br />AI AGENT</span></div>
+          <p class="card__tags mono">langgraph · gemini · rag · faiss · pytest</p>
+        </a>
+
+        <a class="card card--b" href="https://github.com/Harshraj7718" target="_blank" rel="noopener" style="--r:3deg; --x:20%;" data-speed="-0.08">
+          <p class="card__note mono">plain english in.<br />safe CRUD out.</p>
+          <div class="card__art"><span class="card__num">06</span><span class="card__name">AGENTIC<br />NLP CHATBOT</span></div>
+          <p class="card__tags mono">fastapi · langchain · langgraph · postgres</p>
+        </a>
+      </div>
+    </section>
+
+    <!-- ===== FAQ ===== -->
+    <section class="faq" id="faq">
+      <h2 class="display accent reveal">BEFORE YOU ASK...</h2>
+      <div class="faq__grid">
+        <article class="faq__item reveal">
+          <span class="mono accent">01</span>
+          <h3>HOW SOON ARE YOU<br />READY TO START?</h3>
+          <p>yesterday. my laptop's already open.</p>
+        </article>
+        <article class="faq__item reveal">
+          <span class="mono accent">02</span>
+          <h3>HOW LONG HAVE YOU BEEN<br />IN THE GAME?</h3>
+          <p>1+ years shipping AI &amp; full-stack products to real users. before that, top 1.5% in JEE among 1M+ — so i've been competing for a while.</p>
+        </article>
+        <article class="faq__item reveal">
+          <span class="mono accent">03</span>
+          <h3>WHO SHOULD NOT HIRE YOU?</h3>
+          <p>if you want someone who waits for a ticket before thinking, i'm not your guy. i ask "why" a lot, and i'll push back when something doesn't make sense.</p>
+        </article>
+        <article class="faq__item reveal">
+          <span class="mono accent">04</span>
+          <h3>WHAT'S THE FASTEST WAY<br />TO GET YOUR BEST WORK?</h3>
+          <p>a hard problem, a clear goal and blunt feedback. give me ownership and get out of the way — i'll come back with something running.</p>
+        </article>
+        <article class="faq__item reveal">
+          <span class="mono accent">05</span>
+          <h3>WHAT MAKES YOU DANGEROUS?</h3>
+          <p>full-stack + AI. ui, apis, databases, deployment, LLMs — one person, zero hand-offs.</p>
+        </article>
+        <article class="faq__item reveal">
+          <span class="mono accent">06</span>
+          <h3>WHAT DO YOU STILL<br />SUCK AT?</h3>
+          <p>leaving working code alone. if it works, i'll want to make it faster. dangerous as a fresh repo and a free weekend.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== Unfair advantage ===== -->
+    <section class="unfair" aria-label="Hire your unfair advantage">
+      <div class="unfair__lines marker" aria-hidden="true">
+        <p>hire your unfair advantage.</p>
+        <p>hire your unfair advantage.</p>
+        <p>hire your unfair advantage.</p>
+        <p>hire your unfair advantage.</p>
+        <p>hire your unfair advantage.</p>
+        <p>hire your unfair advantage.</p>
+        <p>hire your unfair advantage.</p>
+        <p>hire your unfair advantage.</p>
+      </div>
+      <span class="unfair__word unfair__word--1">UNFAIR</span>
+      <span class="unfair__word unfair__word--2">YOUR</span>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer" id="contact">
+    <a href="#top" class="bracket mono footer__top"><span>BACK TO TOP</span></a>
+    <div class="footer__row">
+      <div class="footer__hi">
+        <a href="#top" class="logo logo--big">Harsh<span class="logo__bolt">⚡</span></a>
+        <p>i'm even better in conversation.<br />say hi at</p>
+        <ul class="socials">
+          <li><a href="https://linkedin.com/in/harsh-raj-4b803125a" target="_blank" rel="noopener" data-text="LINKEDIN">LINKEDIN</a></li>
+          <li><a href="https://github.com/Harshraj7718" target="_blank" rel="noopener" data-text="GITHUB">GITHUB</a></li>
+          <li><a href="mailto:rajharsh71018@gmail.com" data-text="MAIL">MAIL</a></li>
+          <li><a href="tel:+916203367789" data-text="CALL">CALL</a></li>
+          <li><a href="assets/Harsh_Raj_Resume.pdf" target="_blank" rel="noopener" data-text="RESUME">RESUME</a></li>
+        </ul>
+      </div>
+      <ul class="footer__nav">
+        <li><a href="#about">ABOUT <em>01</em></a></li>
+        <li><a href="#experience">EXPERIENCE <em>02</em></a></li>
+        <li><a href="#work">WORK <em>03</em></a></li>
+        <li><a href="#faq">BEFORE YOU ASK <em>04</em></a></li>
+        <li><a href="https://booklynkev.com" target="_blank" rel="noopener">BOOKLYNK EV <em>05</em></a></li>
+        <li><a href="https://frictioncharge.com" target="_blank" rel="noopener">FRICTION CHARGE <em>06</em></a></li>
+        <li><a href="https://aivora-sooty-sigma.vercel.app" target="_blank" rel="noopener">AIVORA <em>07</em></a></li>
+        <li><a href="https://github.com/Harshraj7718" target="_blank" rel="noopener">GITHUB <em>08</em></a></li>
+      </ul>
+    </div>
+    <div class="footer__legal mono">
+      <span>HANDMADE WITH ☕ AND 🧠 AND ⌨️</span>
+      <span>© 2026 HARSH RAJ, ALL RIGHTS RESERVED.</span>
+    </div>
+    <div class="footer__giant" aria-hidden="true">BREAK NORMAL</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
