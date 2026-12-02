@@ -16,7 +16,7 @@ const SHEETS = [
     ],
     closing: 'Talk soon,',
     signature: 'Harsh',
-    ink: '#0F1F3D',
+    ink: '#1E1E1E',
   },
   {
     kind: 'photo',
@@ -40,7 +40,7 @@ const SHEETS = [
     closing: 'Sincerely,',
     signature: 'Harsh',
     signer: 'Harsh Raj',
-    stamp: { text: 'Open to work', date: "Nov '26", color: '#2F4F86' },
+    stamp: { text: 'Open to work', date: "Nov '26", color: '#D62828' },
   },
 ];
 
@@ -60,7 +60,7 @@ export default function Notes() {
   }, { scope: root });
 
   return (
-    <section className="notes" id="notes" ref={root}>
+    <section className="notes" id="notes" ref={root} data-dark>
       <div className="notes__top">
         <div>
           <p className="mono eyebrow">( A NOTE FROM MY SIDE )</p>

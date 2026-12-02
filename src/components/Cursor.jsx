@@ -2,13 +2,12 @@ import { useEffect, useRef } from 'react';
 import { gsap, isTouch } from '../gsap.js';
 
 /**
- * Two-part cursor: a fast dot and a lagging ring (mix-blend difference).
- * Elements with data-cursor="label" grow the ring and show the label.
+ * Two-part cursor: a red four-point spark (fast) and a lagging red ring.
+ * Links, buttons and [data-cursor] elements swell the ring and spin the spark.
  */
 export default function Cursor() {
   const dot = useRef(null);
   const ring = useRef(null);
-  const label = useRef(null);
 
   useEffect(() => {
     if (isTouch()) return;
@@ -24,24 +23,16 @@ export default function Cursor() {
     const over = (e) => {
       const t = e.target.closest('[data-cursor], a, button');
       if (!t) return;
-      const text = t.getAttribute('data-cursor');
-      if (text) {
-        label.current.textContent = text;
-        ring.current.classList.add('is-label');
-        gsap.to(ring.current, { scale: 3.4, backgroundColor: '#F2EBDD', borderColor: 'transparent', duration: 0.4, ease: 'expo.out' });
-        gsap.to(label.current, { autoAlpha: 1, duration: 0.2 });
-        gsap.to(dot.current, { scale: 0, duration: 0.2 });
-      } else {
-        gsap.to(ring.current, { scale: 1.8, duration: 0.4, ease: 'expo.out' });
-        gsap.to(dot.current, { scale: 0.4, duration: 0.2 });
-      }
+      dot.current.classList.add('is-hot');
+      // no label text — hovering just changes the cursor: ring swells, spark spins (see .is-hot)
+      gsap.to(ring.current, { scale: 1.8, duration: 0.4, ease: 'expo.out' });
+      gsap.to(dot.current, { scale: 0.6, duration: 0.2 });
     };
     const out = (e) => {
       const t = e.target.closest('[data-cursor], a, button');
       if (!t || t.contains(e.relatedTarget)) return;
-      ring.current.classList.remove('is-label');
-      gsap.to(ring.current, { scale: 1, backgroundColor: 'transparent', borderColor: '#ffffff', duration: 0.4, ease: 'expo.out' });
-      gsap.to(label.current, { autoAlpha: 0, duration: 0.15 });
+      dot.current.classList.remove('is-hot');
+      gsap.to(ring.current, { scale: 1, duration: 0.4, ease: 'expo.out' });
       gsap.to(dot.current, { scale: 1, duration: 0.2 });
     };
     const down = () => gsap.to(ring.current, { scale: '-=0.3', duration: 0.15 });
@@ -49,20 +40,6 @@ export default function Cursor() {
     const leave = () => gsap.to([dot.current, ring.current], { autoAlpha: 0, duration: 0.2 });
     const enter = () => gsap.to([dot.current, ring.current], { autoAlpha: 1, duration: 0.2 });
 
-    // content can scroll out from under a still pointer — drop a stale label
-    let last = { x: -1, y: -1 };
-    const track = (e) => { last = { x: e.clientX, y: e.clientY }; };
-    const recheck = () => {
-      if (!ring.current.classList.contains('is-label')) return;
-      const el = document.elementFromPoint(last.x, last.y);
-      if (el && el.closest('[data-cursor]')) return;
-      ring.current.classList.remove('is-label');
-      gsap.to(ring.current, { scale: 1, backgroundColor: 'transparent', borderColor: '#ffffff', duration: 0.3 });
-      gsap.to(label.current, { autoAlpha: 0, duration: 0.15 });
-      gsap.to(dot.current, { scale: 1, duration: 0.2 });
-    };
-    window.addEventListener('pointermove', track);
-    window.addEventListener('scroll', recheck, { passive: true });
     window.addEventListener('pointermove', move);
     document.addEventListener('pointerover', over);
     document.addEventListener('pointerout', out);
@@ -73,8 +50,6 @@ export default function Cursor() {
     return () => {
       document.documentElement.classList.remove('has-cursor');
       window.removeEventListener('pointermove', move);
-      window.removeEventListener('pointermove', track);
-      window.removeEventListener('scroll', recheck);
       document.removeEventListener('pointerover', over);
       document.removeEventListener('pointerout', out);
       window.removeEventListener('pointerdown', down);
@@ -86,7 +61,7 @@ export default function Cursor() {
 
   return (
     <>
-      <div className="cursor-ring" ref={ring} aria-hidden="true"><span ref={label} /></div>
+      <div className="cursor-ring" ref={ring} aria-hidden="true"></div>
       <div className="cursor-dot" ref={dot} aria-hidden="true" />
     </>
   );

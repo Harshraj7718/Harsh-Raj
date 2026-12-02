@@ -1,7 +1,7 @@
 import { useRef, useState } from 'react';
 import { gsap, useGSAP, ScrollTrigger } from '../gsap.js';
 
-const LINE = "OPEN TO SDE & AI ENGINEER ROLES — LET'S BUILD SOMETHING LOUD";
+const LINE = "OPEN TO SDE & AI ENGINEER ROLES??!! HIRE ME BEFORE SOMEONE ELSE DOES";
 
 export default function TopBar() {
   const root = useRef(null);
@@ -38,7 +38,7 @@ export default function TopBar() {
     <div className="topbar" ref={root}>
       <div className="topbar__track" ref={track}>
         {items.map((_, i) => (
-          <span key={i}>{LINE}<i>◆</i></span>
+          <span key={i}>{LINE}<i>⚡</i></span>
         ))}
       </div>
       <button className="topbar__close" onClick={close} aria-label="Close banner">✕</button>

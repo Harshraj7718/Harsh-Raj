@@ -75,7 +75,7 @@ export default function AsciiHexBg({
 
       // 1 · background: blurred grayscale copy at 90%
       const b = setup(bgRef.current, dpr);
-      b.fillStyle = '#06090f';
+      b.fillStyle = '#0d0d0d';
       b.fillRect(0, 0, W, H);
       b.globalAlpha = 0.9;
       b.filter = 'blur(2px) grayscale(1)';
@@ -155,8 +155,8 @@ export default function AsciiHexBg({
       for (let i = 0; i < n; i++) if (kBase[i] > 0) addHex(paths, kBase[i], xs[i], ys[i]);
       flush(b, paths);
 
-      fx = setup(fxRef.current, dpr);
-      fxDpr = dpr;
+      fx = setup(fxRef.current, 1); // moving layer at 1x — the static honeycomb below keeps the detail
+      fxDpr = 1;
       ready = true;
       draw(performance.now());
     };
@@ -223,7 +223,7 @@ export default function AsciiHexBg({
     const loop = (t) => {
       raf = 0;
       if (disposed || !inView || document.hidden) return;
-      if (t - last > 32) { last = t; draw(t); }
+      if (t - last > 40) { last = t; draw(t); }
       raf = requestAnimationFrame(loop);
     };
     const start = () => { if (!reduced && !raf && inView && !document.hidden) raf = requestAnimationFrame(loop); };

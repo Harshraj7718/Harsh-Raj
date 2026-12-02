@@ -69,6 +69,7 @@ export const experience = [
 export const projects = [
   {
     n: '01', name: ['BOOKLYNK', 'EV'], tone: 'navy', href: 'https://booklynkev.com',
+    img: '/assets/work/booklynk-ev.png', caption: 'one-man army: designed, built & still running an EV fleet platform.', alt: 'A 1910s electric car being charged outside a wooden garage',
     kind: 'FREELANCE', status: 'LIVE', sub: 'an EV rental & fleet platform',
     note: 'one-man army — designed, built, deployed and still maintaining it. real customers.',
     tags: ['Next.js', 'FastAPI', 'PostgreSQL', 'Docker'],
@@ -76,6 +77,7 @@ export const projects = [
   },
   {
     n: '02', name: ['CROCCLE', 'SEARCH'], tone: 'cream', href: '#experience',
+    img: '/assets/work/croccle-search.jpg', caption: 'taught a search bar to understand what people actually mean.', alt: 'Clerks sorting index cards at the Library of Congress card division',
     kind: 'FULL-TIME', status: 'IN PROD', sub: 'semantic search that gets intent',
     note: 'moved keyword lookups to sentence embeddings + FAISS on a conversational search product.',
     tags: ['NLP', 'Transformers', 'FAISS'],
@@ -83,6 +85,7 @@ export const projects = [
   },
   {
     n: '03', name: ['AIVORA'], tone: 'navy', href: 'https://aivora-sooty-sigma.vercel.app',
+    img: '/assets/work/aivora.jpg', caption: 'keeping an eye on what the AIs say about your brand.', alt: 'A 1940s radar operator in headphones watching his scope',
     kind: 'PRODUCT', status: 'LIVE', sub: 'AI visibility, tracked',
     note: 'SEO, but for AI answers — how often do ChatGPT, Gemini, Claude & Perplexity mention your brand?',
     tags: ['Next.js', 'TypeScript', 'Claude API'],
@@ -90,6 +93,7 @@ export const projects = [
   },
   {
     n: '04', name: ['FRICTION', 'CHARGE'], tone: 'cream', href: 'https://frictioncharge.com',
+    img: '/assets/work/friction-charge.jpg', caption: 'first mockup to live site for DC fast-charging. solo.', alt: 'Nikola Tesla seated in his lab as huge electric sparks arc overhead',
     kind: 'FREELANCE', status: 'LIVE', sub: 'DC fast-charging, across India',
     note: 'first mockup to going live, solo — plan comparison, network map and a partner enquiry flow.',
     tags: ['Next.js', 'React', 'SEO', 'UI Design'],
@@ -97,6 +101,7 @@ export const projects = [
   },
   {
     n: '05', name: ['AUTOSTREAM', 'AI AGENT'], tone: 'navy', href: 'https://github.com/Harshraj7718',
+    img: '/assets/work/autostream.png', caption: 'an agent that reads the docs before it opens its mouth.', alt: 'Engineers re-wiring the ENIAC computer in the 1940s',
     kind: 'AI AGENT', status: 'GITHUB', sub: 'an agent that reads before it talks',
     note: 'LangGraph agent that pulls context from a FAISS index before Gemini answers, with a Pytest eval set.',
     tags: ['LangGraph', 'Gemini', 'RAG', 'Pytest'],
@@ -104,6 +109,7 @@ export const projects = [
   },
   {
     n: '06', name: ['AGENTIC', 'CHATBOT'], tone: 'cream', href: 'https://github.com/Harshraj7718',
+    img: '/assets/work/agentic-chatbot.jpg', caption: 'plain english in. safe database ops out.', alt: 'Three men patching cables on a portable telephone switchboard',
     kind: 'AI AGENT', status: 'GITHUB', sub: 'plain english → safe CRUD',
     note: 'turns natural-language requests into validated create / read / update / delete on PostgreSQL.',
     tags: ['FastAPI', 'LangChain', 'PostgreSQL'],

@@ -9,7 +9,8 @@ import Header from './components/Header.jsx';
 import Hero from './components/Hero.jsx';
 import Notes from './components/Notes.jsx';
 import Person from './components/Person.jsx';
-import StackMarquee from './components/StackMarquee.jsx';
+import Quote from './components/Quote.jsx';
+import Unfair from './components/Unfair.jsx';
 import Experience from './components/Experience.jsx';
 import Work from './components/Work.jsx';
 import Faq from './components/Faq.jsx';
@@ -56,11 +57,12 @@ export default function App() {
       <Header />
       <main id="top">
         <Hero ready={ready} />
+        <Quote />
         <Person />
-        <StackMarquee />
         <Work />
         <Experience />
         <Faq />
+        <Unfair />
         <Notes />
       </main>
       <Footer />

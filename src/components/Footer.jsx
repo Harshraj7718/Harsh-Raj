@@ -1,6 +1,7 @@
 import { useRef } from 'react';
 import { gsap, useGSAP, SplitText } from '../gsap.js';
 import Magnetic from './Magnetic.jsx';
+import Logo from './Logo.jsx';
 import ScrambleLink from './ScrambleLink.jsx';
 import { scrollToHash } from './Header.jsx';
 import { profile } from '../data.js';
@@ -25,9 +26,9 @@ export default function Footer() {
       yPercent: 100, stagger: { each: 0.04, from: 'center' }, ease: 'expo.out', duration: 1.4,
       scrollTrigger: { trigger: '.footer__giant', start: 'top 98%' },
     });
-    gsap.from('.footer__cta .ch-line', {
-      yPercent: 110, stagger: 0.1, duration: 1.1, ease: 'expo.out',
-      scrollTrigger: { trigger: '.footer__cta', start: 'top 85%' },
+    gsap.from('.footer__hi > *, .footer__nav li', {
+      y: 30, autoAlpha: 0, stagger: 0.05, duration: 0.9, ease: 'expo.out',
+      scrollTrigger: { trigger: '.footer__row', start: 'top 88%' },
     });
   }, { scope: root });
 
@@ -39,25 +40,10 @@ export default function Footer() {
 
   return (
     <footer className="footer" id="contact" ref={root}>
-      <div className="footer__cta">
-        <p className="mono eyebrow">( GOT A HARD PROBLEM? )</p>
-        <h2 className="display">
-          <span className="line-mask"><span className="ch-line">LET'S MAKE IT</span></span>
-          <span className="line-mask"><span className="ch-line"><em className="serif">someone else's</em></span></span>
-          <span className="line-mask"><span className="ch-line">PROBLEM.</span></span>
-        </h2>
-        <Magnetic strength={0.3}>
-          <a className="pill" href={`mailto:${profile.email}`} data-cursor="SAY HI">
-            <span className="pill__fill" aria-hidden="true" />
-            <span className="pill__text">{profile.email}</span>
-          </a>
-        </Magnetic>
-      </div>
-
       <div className="footer__row">
         <div className="footer__hi">
-          <a href="#top" className="logo logo--big" onClick={(e) => nav(e, '#top')}>Harsh<span className="logo__bolt">⚡</span></a>
-          <p>i'm even better in conversation.<br />say hi at</p>
+          <a href="#top" className="logo logo--big" onClick={(e) => nav(e, '#top')} aria-label="Harsh Raj — back to top"><Logo /></a>
+          <p>i'm even better in conversation.<br />say hi at <a className="footer__mail" href={`mailto:${profile.email}`} data-cursor="SAY HI">{profile.email}</a></p>
           <ul className="socials">
             <li><Magnetic><ScrambleLink href={profile.linkedin} target="_blank" rel="noopener">LINKEDIN</ScrambleLink></Magnetic></li>
             <li><Magnetic><ScrambleLink href={profile.github} target="_blank" rel="noopener">GITHUB</ScrambleLink></Magnetic></li>
@@ -82,7 +68,6 @@ export default function Footer() {
       </div>
 
       <div className="footer__legal mono">
-        <span>HANDMADE WITH ☕ AND 🧠 AND ⌨️ — REACT + GSAP</span>
         <span>© 2026 HARSH RAJ, ALL RIGHTS RESERVED.</span>
       </div>
       <div className="footer__giant" aria-hidden="true">BREAK NORMAL</div>
